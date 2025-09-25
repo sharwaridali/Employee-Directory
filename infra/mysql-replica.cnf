@@ -1,0 +1,11 @@
+[mysqld]
+server-id=2
+relay_log=relay-bin
+read_only=1
+# Replica specific settings
+skip_slave_start=1
+# Replication settings
+relay-log=relay-bin
+log-slave-updates=1
+# Prevent automatic server_id generation
+skip-server-id-generation

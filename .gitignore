@@ -1,0 +1,9 @@
+/.vscode/
+/node_modules/
+/bin/
+/obj/
+/dist/
+/coverage/
+/.env
+/infra/mysql-data/
+/infra/mysql-replica-data/

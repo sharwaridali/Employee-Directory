@@ -1,0 +1,18 @@
+[mysqld]
+server-id=1
+log-bin=mysql-bin
+binlog-format=ROW
+gtid_mode=ON
+enforce-gtid-consistency=ON
+binlog-checksum=NONE
+log-slave-updates=ONqld]
+server-id=1
+log_bin=mysql-bin
+binlog_format=ROW
+# Enable binary logging for replication
+log-bin=mysql-bin
+binlog_format=ROW
+# Allow replication client to connect
+bind-address=0.0.0.0
+# Prevent automatic server_id generation
+skip-server-id-generation
